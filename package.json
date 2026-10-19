@@ -1,0 +1,11 @@
+{
+  "name": "hmsk-mtd-checker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Find out whether and from when you must use Making Tax Digital for Income Tax (UK). Static, no dependencies.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/",
+    "start": "python3 -m http.server 8080 --directory public"
+  }
+}
