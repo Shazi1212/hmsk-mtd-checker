@@ -55,9 +55,9 @@
   }
   function chipFor(iso) {
     var n = daysUntil(iso);
-    if (n < 0) return '<span class="chip chip--on">[' + esc(lang === 'de' ? 'gilt' : 'in force') + ']</span>';
-    if (n === 0) return '<span class="chip chip--on">[' + esc(lang === 'de' ? 'heute' : 'today') + ']</span>';
-    return '<span class="chip">[' + esc(lang === 'de' ? 'in ' + n + ' Tagen' : 'in ' + n + ' days') + ']</span>';
+    if (n < 0) return '<span class="chip chip--on">' + esc(lang === 'de' ? 'gilt' : 'in force') + '</span>';
+    if (n === 0) return '<span class="chip chip--on">' + esc(lang === 'de' ? 'heute' : 'today') + '</span>';
+    return '<span class="chip">' + esc(lang === 'de' ? 'in ' + n + ' Tagen' : 'in ' + n + ' days') + '</span>';
   }
   function link(href) { return SITE + href; }
   function resultUrl() {
@@ -165,12 +165,12 @@
     // next deadlines
     var dls = isIn ? L.deadlines(r.start, today, 5) : [];
     if (dls.length) {
-      html.push('<h2 class="h2"><span class="ps">#</span> ' + esc(t('dl_title')) + '</h2>' +
+      html.push('<h2 class="h2">' + esc(t('dl_title')) + '</h2>' +
         '<table class="dl"><thead><tr><th>' + esc(t('dl_due')) + '</th><th>' + esc(t('dl_what')) + '</th><th>' + esc(t('dl_covers')) + '</th></tr></thead><tbody>' +
         dls.map(function (d) {
           var what = d.kind === 'q' ? t('dl_q', { q: d.q, ty: d.taxYear }) : t('dl_ret', { ty: d.taxYear });
           var covers = d.kind === 'q' ? t('dl_covers_q', { end: fmtDate(d.periodEnd) }) : t('dl_covers_ret');
-          var pts = d.points ? '' : ' <span class="chip">[' + esc(t('dl_nopoints')) + ']</span>';
+          var pts = d.points ? '' : ' <span class="chip">' + esc(t('dl_nopoints')) + '</span>';
           return '<tr><td>' + esc(fmtDate(d.due)) + '</td><td>' + esc(what) + pts + '</td><td>' + esc(covers) + '</td></tr>';
         }).join('') + '</tbody></table><p class="small dim">' + esc(t('dl_note')) + '</p>');
     }
@@ -189,7 +189,7 @@
     }
     todos.push('todo_advisor');
     var tv = { d: r.start ? fmtDate(r.start) : '', year: r.step ? r.step.year : '' };
-    html.push('<h2 class="h2"><span class="ps">#</span> ' + esc(t('todo_title')) + '</h2><ul class="todo">' +
+    html.push('<h2 class="h2">' + esc(t('todo_title')) + '</h2><ul class="todo">' +
       todos.map(function (k) {
         var s = esc(t(k, tv));
         if (k === 'todo_exm_check' || k === 'todo_exempt') s += ' <a href="' + EXEMPT_URL + '" rel="noopener" target="_blank">GOV.UK &rarr;</a>';
@@ -197,7 +197,7 @@
       }).join('') + '</ul>');
 
     // reminders
-    html.push('<h2 class="h2"><span class="ps">#</span> ' + esc(t(dls.length ? 'rem_title' : 'upd_title')) + '</h2><div class="rem">');
+    html.push('<h2 class="h2">' + esc(t(dls.length ? 'rem_title' : 'upd_title')) + '</h2><div class="rem">');
     if (dls.length) {
       html.push('<button type="button" class="btn btn--main" id="icsBtn">' + esc(t('rem_btn')) + '</button>' +
         '<p class="small">' + esc(t('rem_desc', { n: dls.length })) + '</p>' +
@@ -208,7 +208,7 @@
     html.push('</div>');
 
     // next step
-    html.push('<h2 class="h2"><span class="ps">#</span> ' + esc(t('next_title')) + '</h2><div class="next">');
+    html.push('<h2 class="h2">' + esc(t('next_title')) + '</h2><div class="next">');
     if (isIn) {
       html.push('<a class="btn btn--line" href="' + SOFTWARE_URL + '" rel="noopener" target="_blank">' + esc(t('next_software')) + ' &rarr;</a>' +
         '<p class="small">' + esc(t('next_software_d')) + '</p>');

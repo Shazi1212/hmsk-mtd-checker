@@ -5,10 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Am I in? Making Tax Digital for Income Tax checker (UK)</title>
 <meta name="description" content="A few questions show whether and from when you must use Making Tax Digital for Income Tax (2026, 2027 or 2028), what to do, and your quarterly update deadlines.">
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#0B0F0C">
+<meta name="theme-color" content="#EFF1F2">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="app.css?v=1">
+<link rel="preload" href="fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="letterpress.css?v=2">
+<link rel="stylesheet" href="app.css?v=4">
 </head>
 <body>
 
@@ -26,7 +27,7 @@
 
 <main class="wrap main">
   <header class="head">
-    <p class="cmd"><span class="ps">$</span> <span data-i18n="cmd">mtd --am-i-in</span></p>
+    <p class="eyebrow"><span data-i18n="cmd">MTD for Income Tax Checker</span></p>
     <h1 data-i18n="h1">Making Tax Digital for Income Tax: am I in?</h1>
     <p class="lead" data-i18n="lead">Answer a few questions. You get whether and from when you must use Making Tax Digital, what to do, and your quarterly update deadlines.</p>
   </header>
@@ -83,7 +84,7 @@
       </fieldset>
 
       <details class="calc" id="calc">
-        <summary><span class="flag">--add-up</span> <span data-i18n="calc_title">Not sure? Add up your qualifying income</span></summary>
+        <summary><span data-i18n="calc_title">Not sure? Add up your qualifying income</span></summary>
         <p class="hint" data-i18n="calc_hint">For one tax year, before expenses. For jointly owned property, enter only your share.</p>
         <label class="calc__f"><span data-i18n="calc_se">Self-employment turnover (all businesses)</span> <span class="calc__in">£ <input type="number" id="calcSe" min="0" step="1" inputmode="decimal"></span></label>
         <label class="calc__f"><span data-i18n="calc_prop">Property income, UK and abroad (your share)</span> <span class="calc__in">£ <input type="number" id="calcProp" min="0" step="1" inputmode="decimal"></span></label>
@@ -94,13 +95,13 @@
     </form>
 
     <section class="panel result" id="result" aria-live="polite">
-      <p class="result__title"><span class="ps">&gt;</span> <span data-i18n="result">Your result</span></p>
+      <p class="result__title"><span data-i18n="result">Your result</span></p>
       <div id="resultBody"></div>
     </section>
   </div>
 
   <section class="sources">
-    <p class="cmd"><span class="ps">$</span> <span data-i18n="sources_cmd">cat sources.txt</span></p>
+    <p class="cmd"><span data-i18n="sources_cmd">Sources</span></p>
     <ul id="sourcesList"></ul>
     <p class="note" data-i18n="note">Not tax advice. This checker summarises HMRC guidance on GOV.UK as of 19 October 2026. Your case can differ, so check with HMRC or an accountant before you rely on it.</p>
   </section>
@@ -112,7 +113,7 @@
 
 <script src="config.js"></script>
 <script src="logic.js"></script>
-<script src="i18n.js"></script>
-<script src="app.js"></script>
+<script src="i18n.js?v=4"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>
