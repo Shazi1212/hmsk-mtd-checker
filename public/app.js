@@ -201,7 +201,7 @@
     if (dls.length) {
       html.push('<button type="button" class="btn btn--main" id="icsBtn">' + esc(t('rem_btn')) + '</button>' +
         '<p class="small">' + esc(t('rem_desc', { n: dls.length })) + '</p>' +
-        '<p class="small"><a href="' + esc(link(t('contact_href'))) + '">' + esc(t('rem_mail')) + ' &rarr;</a> ' + esc(t('rem_mail_d')) + '</p>');
+        '<p class="small"><a href="' + esc(link(t('rem_href'))) + '">' + esc(t('rem_mail')) + ' &rarr;</a> ' + esc(t('rem_mail_d')) + '</p>');
     } else {
       html.push('<p class="small"><a href="' + esc(link(t('contact_href'))) + '">' + esc(t('upd_mail')) + ' &rarr;</a> ' + esc(t('upd_mail_d')) + '</p>');
     }

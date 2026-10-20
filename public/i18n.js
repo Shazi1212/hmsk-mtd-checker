@@ -35,7 +35,7 @@ window.MTD_I18N = {
     imprint: 'Imprint', imprint_href: '/imprint/', privacy: 'Privacy', privacy_href: '/privacy/',
     home_href: '/tools/mtd-checker/',
     invoice_href: '/tools/invoice/',
-    contact_href: '/?topic=mtd-checker#contact',
+    contact_href: '/subscribe/?topic=mtd-checker', rem_href: '/subscribe/?topic=mtd-reminders',
 
     verdict_in: 'Yes. You must use Making Tax Digital for Income Tax from {d}.',
     verdict_since: 'Yes. You should have used Making Tax Digital for Income Tax since {d}. Sign up now if you have not.',
@@ -85,9 +85,9 @@ window.MTD_I18N = {
     rem_btn: 'Add your next deadlines to your calendar',
     rem_desc: 'Downloads an .ics file with your next {n} deadlines, each with an alert 7 days before at 9:00. Works with Google, Apple and Outlook calendars. Nothing is sent anywhere.',
     rem_mail: 'Or get an email before each deadline',
-    rem_mail_d: 'Send me your email through the contact form and I will remind you before each quarterly deadline. There is no newsletter yet.',
+    rem_mail_d: 'An email 14 and 3 days before each quarterly deadline (7 Aug, 7 Nov, 7 Feb, 7 May). Double opt-in, one-click unsubscribe.',
     upd_mail: 'Get an email if the rules change',
-    upd_mail_d: 'Send me a note through the contact form and I will write to you myself. There is no newsletter yet.',
+    upd_mail_d: 'One email when HMRC changes the rules or this checker gets an update. Double opt-in, one-click unsubscribe.',
 
     next_title: 'Next step',
     next_software: 'Find compatible software on GOV.UK',
@@ -146,7 +146,7 @@ window.MTD_I18N = {
     imprint: 'Impressum', imprint_href: '/impressum/', privacy: 'Datenschutz', privacy_href: '/datenschutz/',
     home_href: '/de/tools/mtd-checker/',
     invoice_href: '/de/tools/invoice/',
-    contact_href: '/de/?topic=mtd-checker#contact',
+    contact_href: '/de/newsletter/?topic=mtd-checker', rem_href: '/de/newsletter/?topic=mtd-reminders',
 
     verdict_in: 'Ja. Sie müssen Making Tax Digital for Income Tax ab {d} nutzen.',
     verdict_since: 'Ja. Sie hätten Making Tax Digital for Income Tax seit {d} nutzen sollen. Melden Sie sich jetzt an, falls noch nicht geschehen.',
@@ -196,9 +196,9 @@ window.MTD_I18N = {
     rem_btn: 'Nächste Fristen in den Kalender eintragen',
     rem_desc: 'Lädt eine .ics-Datei mit Ihren nächsten {n} Fristen, jeweils mit Hinweis 7 Tage vorher um 9:00 Uhr. Für Google-, Apple- und Outlook-Kalender. Es wird nichts versendet.',
     rem_mail: 'Oder vor jeder Frist eine E-Mail bekommen',
-    rem_mail_d: 'Schicken Sie mir Ihre E-Mail-Adresse über das Kontaktformular, dann erinnere ich Sie vor jeder Quartalsfrist. Einen Newsletter gibt es noch nicht.',
+    rem_mail_d: 'Eine E-Mail 14 und 3 Tage vor jeder Quartalsfrist (7. Aug., 7. Nov., 7. Feb., 7. Mai). Double-Opt-in, Abmelden mit einem Klick.',
     upd_mail: 'E-Mail bekommen, wenn sich die Regeln ändern',
-    upd_mail_d: 'Schreiben Sie mir über das Kontaktformular, dann melde ich mich selbst. Einen Newsletter gibt es noch nicht.',
+    upd_mail_d: 'Eine E-Mail, wenn HMRC die Regeln ändert oder der Check ein Update bekommt. Double-Opt-in, Abmelden mit einem Klick.',
 
     next_title: 'Nächster Schritt',
     next_software: 'Passende Software auf GOV.UK finden',
