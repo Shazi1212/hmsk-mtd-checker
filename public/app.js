@@ -133,6 +133,7 @@
       return;
     }
     var html = [];
+    var uses = window.HMSKMoment ? HMSKMoment.use('mtd-checker') : 0; // email is offered from the second use on
     var isIn = r.status === 'in' || r.status === 'unsure';
 
     // verdict
@@ -200,11 +201,9 @@
     html.push('<h2 class="h2">' + esc(t(dls.length ? 'rem_title' : 'upd_title')) + '</h2><div class="rem">');
     if (dls.length) {
       html.push('<button type="button" class="btn btn--main" id="icsBtn">' + esc(t('rem_btn')) + '</button>' +
-        '<p class="small">' + esc(t('rem_desc', { n: dls.length })) + '</p>' +
-        '<p class="small"><a href="' + esc(link(t('rem_href'))) + '">' + esc(t('rem_mail')) + ' &rarr;</a> ' + esc(t('rem_mail_d')) + '</p>');
-    } else {
-      html.push('<p class="small"><a href="' + esc(link(t('contact_href'))) + '">' + esc(t('upd_mail')) + ' &rarr;</a> ' + esc(t('upd_mail_d')) + '</p>');
+        '<p class="small">' + esc(t('rem_desc', { n: dls.length })) + '</p>');
     }
+    if (uses >= 2) html.push('<div id="emBox"></div>');
     html.push('</div>');
 
     // next step
@@ -222,8 +221,20 @@
 
     body.innerHTML = html.join('');
     if (dls.length) $('#icsBtn').addEventListener('click', function () { downloadICS(dls); });
+    if (uses >= 2) emailMoment(dls.length > 0);
     $('#shareBtn').addEventListener('click', share);
     $('#printBtn').addEventListener('click', function () { window.print(); });
+  }
+
+  // Second use: emails before each quarterly deadline (fixed dates for everyone, so nothing but the address is sent),
+  // or, when MTD does not apply yet, an email when the rules change.
+  function emailMoment(dated) {
+    HMSKMoment.render($('#emBox'), {
+      lang: lang, action: link('/email/subscribe.php'), privacy: link(t('privacy_href')) + '#newsletter',
+      source: '/apps/mtd-checker/', consent: 'topic',
+      topic: dated ? 'mtd-reminders' : 'mtd-checker', topicName: t(dated ? 'em_topic' : 'em_topic_upd'),
+      title: t(dated ? 'rem_mail' : 'upd_mail'), intro: t(dated ? 'rem_mail_d' : 'upd_mail_d'),
+    });
   }
 
   function row(date, title, desc, chip, strong) {

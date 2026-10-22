@@ -85,7 +85,8 @@ window.MTD_I18N = {
     rem_btn: 'Add your next deadlines to your calendar',
     rem_desc: 'Downloads an .ics file with your next {n} deadlines, each with an alert 7 days before at 9:00. Works with Google, Apple and Outlook calendars. Nothing is sent anywhere.',
     rem_mail: 'Or get an email before each deadline',
-    rem_mail_d: 'An email 14 and 3 days before each quarterly deadline (7 Aug, 7 Nov, 7 Feb, 7 May). Double opt-in, one-click unsubscribe.',
+    rem_mail_d: 'An email 14 and 3 days before each quarterly deadline (7 Aug, 7 Nov, 7 Feb, 7 May). The dates are the same for everyone, so only your email address is sent; your answers stay here.',
+    em_topic: 'MTD for Income Tax: quarterly deadline reminders (UK)', em_topic_upd: 'Updates to MTD for Income Tax Checker',
     upd_mail: 'Get an email if the rules change',
     upd_mail_d: 'One email when HMRC changes the rules or this checker gets an update. Double opt-in, one-click unsubscribe.',
 
@@ -196,7 +197,8 @@ window.MTD_I18N = {
     rem_btn: 'Nächste Fristen in den Kalender eintragen',
     rem_desc: 'Lädt eine .ics-Datei mit Ihren nächsten {n} Fristen, jeweils mit Hinweis 7 Tage vorher um 9:00 Uhr. Für Google-, Apple- und Outlook-Kalender. Es wird nichts versendet.',
     rem_mail: 'Oder vor jeder Frist eine E-Mail bekommen',
-    rem_mail_d: 'Eine E-Mail 14 und 3 Tage vor jeder Quartalsfrist (7. Aug., 7. Nov., 7. Feb., 7. Mai). Double-Opt-in, Abmelden mit einem Klick.',
+    rem_mail_d: 'Eine E-Mail 14 und 3 Tage vor jeder Quartalsfrist (7. Aug., 7. Nov., 7. Feb., 7. Mai). Die Termine sind für alle gleich, deshalb wird nur Ihre E-Mail-Adresse übertragen; Ihre Antworten bleiben hier.',
+    em_topic: 'MTD for Income Tax: Erinnerung an die Quartalsfristen (UK)', em_topic_upd: 'Updates zu MTD for Income Tax Checker',
     upd_mail: 'E-Mail bekommen, wenn sich die Regeln ändern',
     upd_mail_d: 'Eine E-Mail, wenn HMRC die Regeln ändert oder der Check ein Update bekommt. Double-Opt-in, Abmelden mit einem Klick.',
 
