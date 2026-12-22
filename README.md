@@ -4,6 +4,8 @@ Sole traders and landlords in the UK move to Making Tax Digital for Income Tax i
 
 **Use it free:** https://hmsk.life/tools/mtd-checker/
 
+[![MTD for Income Tax: am I in?: screenshot](https://hmsk.life/assets/images/tools/mtd-checker.png)](https://hmsk.life/tools/mtd-checker/)
+
 ## What it does
 
 - Asks up to five questions (self-employment or property income? an exemption? qualifying income over £50,000 in 2024-25, over £30,000 in 2025-26, over £20,000 in 2026-27?) and updates the result as you answer.
